@@ -1,10 +1,10 @@
 {
-  "version": "0.1.0",
-  "code": 1,
-  "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.1.0.apk",
-  "sha256": "47767731863e8dfb4bb32fbc7238a7a1eeb8318a57669d90136bd8be78b5c0f3",
+  "version": "0.2.0",
+  "code": 2,
+  "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.2.0.apk",
+  "sha256": "a316231226c09af3acc5d0392b4cf8aa7ef3ebfa1b429786ff043e0cfe0041e3",
   "notes": {
-    "uk": "Перша версія: 8 конструкцій мостів, 20 місій, полігон.",
-    "en": "First version: 8 bridge designs, 20 missions, sandbox."
+    "uk": "Арсенал з 11 засобів, удари зверху по полотну, техніка вибухає і валить міст, складніша фізика.",
+    "en": "Arsenal of 11, top strikes on the road, exploding vehicles that break the bridge, deeper physics."
   }
 }
