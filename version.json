@@ -1,10 +1,10 @@
 {
-  "version": "0.4.0",
-  "code": 4,
-  "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.4.0.apk",
-  "sha256": "bad4283df9ff05263c77bba81e9f6c568408ec0fab31a50f94401fbc72b71a6c",
-  "notes": {
-    "uk": "100 місій, випадкові мости 12 типів, дрібні уламки й детальніші руйнування.",
-    "en": "100 missions, random bridges of 12 types, fine debris and more detailed destruction."
-  }
+ "version": "0.5.0",
+ "code": 5,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.5.0.apk",
+ "sha256": "135a8390dd41ac92d906eff0149f89075b8352d7f3814043da4d0b76bd9f4809",
+ "notes": {
+  "uk": "Три складності, монети, магазин ракет і прокачка, потяги, негода, РЕБ і зенітні ракети",
+  "en": "Three difficulty levels, coins, rocket shop and upgrades, trains, bad weather, jamming and homing missiles"
+ }
 }
