@@ -1,10 +1,10 @@
 {
-  "version": "0.2.0",
-  "code": 2,
-  "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.2.0.apk",
-  "sha256": "a316231226c09af3acc5d0392b4cf8aa7ef3ebfa1b429786ff043e0cfe0041e3",
+  "version": "0.3.0",
+  "code": 3,
+  "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.3.0.apk",
+  "sha256": "78723fecbbc690b47aa51bc28282c5d5f84de9cd683493ae17396351b8e73f8a",
   "notes": {
-    "uk": "Арсенал з 11 засобів, удари зверху по полотну, техніка вибухає і валить міст, складніша фізика.",
-    "en": "Arsenal of 11, top strikes on the road, exploding vehicles that break the bridge, deeper physics."
+    "uk": "Тактичний і стратегічний ядерні удари, ударна хвиля, грибоподібна хмара.",
+    "en": "Tactical and strategic nuclear strikes, rolling shock wave, mushroom cloud."
   }
 }
