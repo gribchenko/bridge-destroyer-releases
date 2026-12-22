@@ -1,10 +1,10 @@
 {
-  "version": "0.3.0",
-  "code": 3,
-  "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.3.0.apk",
-  "sha256": "78723fecbbc690b47aa51bc28282c5d5f84de9cd683493ae17396351b8e73f8a",
+  "version": "0.4.0",
+  "code": 4,
+  "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.4.0.apk",
+  "sha256": "bad4283df9ff05263c77bba81e9f6c568408ec0fab31a50f94401fbc72b71a6c",
   "notes": {
-    "uk": "Тактичний і стратегічний ядерні удари, ударна хвиля, грибоподібна хмара.",
-    "en": "Tactical and strategic nuclear strikes, rolling shock wave, mushroom cloud."
+    "uk": "100 місій, випадкові мости 12 типів, дрібні уламки й детальніші руйнування.",
+    "en": "100 missions, random bridges of 12 types, fine debris and more detailed destruction."
   }
 }
