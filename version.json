@@ -1,0 +1,10 @@
+{
+  "version": "0.1.0",
+  "code": 1,
+  "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.1.0.apk",
+  "sha256": "47767731863e8dfb4bb32fbc7238a7a1eeb8318a57669d90136bd8be78b5c0f3",
+  "notes": {
+    "uk": "Перша версія: 8 конструкцій мостів, 20 місій, полігон.",
+    "en": "First version: 8 bridge designs, 20 missions, sandbox."
+  }
+}
