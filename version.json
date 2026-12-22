@@ -1,10 +1,10 @@
 {
- "version": "0.5.0",
- "code": 5,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.5.0.apk",
- "sha256": "135a8390dd41ac92d906eff0149f89075b8352d7f3814043da4d0b76bd9f4809",
+ "version": "0.6.0",
+ "code": 6,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.6.0.apk",
+ "sha256": "7bc5c8fd855cb735ce7c3322228c51fe8516fe47f362466bd2c392adb6ea4882",
  "notes": {
-  "uk": "Три складності, монети, магазин ракет і прокачка, потяги, негода, РЕБ і зенітні ракети",
-  "en": "Three difficulty levels, coins, rocket shop and upgrades, trains, bad weather, jamming and homing missiles"
+  "uk": "Фотореалістична природа, віддзеркалення в річці, місії з куполом ППО та хитрим підривом",
+  "en": "Photo landscapes, river reflections, missions with a defence dome and a cargo trap"
  }
 }
