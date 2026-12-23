@@ -1,10 +1,10 @@
 # Bridge Destroyer - Privacy policy / Політика приватності
 
-Effective date: 22 December 2026. Developer: GSA Production.
+Effective date: 24 December 2026. Developer: GSA Production.
 
 ## English
 
-**What the game itself collects.** Nothing. There is no account. Settings, stars and records are kept only on your device and are removed when you uninstall the game.
+**What the game itself collects.** Nothing. There is no account. Settings, stars and records are kept on your device; we never receive them. If backup is turned on in your Android settings, Android may store a copy in your own Google account. When you uninstall the game, Android may offer to keep its data. The progress code is copied only when you press the button.
 
 **Advertising.** The game shows ads through Google AdMob. Google may process the advertising ID, IP address (approximate location), device information, and ad interactions in order to show and measure ads, prevent fraud and limit repeats. Details: https://policies.google.com/technologies/partner-sites
 
@@ -18,7 +18,7 @@ Effective date: 22 December 2026. Developer: GSA Production.
 
 ## Українська
 
-**Що збирає сама гра.** Нічого. Облікового запису немає. Налаштування, зірки й рекорди зберігаються лише на вашому пристрої й зникають після видалення гри.
+**Що збирає сама гра.** Нічого. Облікового запису немає. Налаштування, зірки й рекорди зберігаються на вашому пристрої, ми їх не отримуємо. Якщо в налаштуваннях Android увімкнено резервне копіювання, Android може зберегти копію у вашому обліковому записі Google. Під час видалення гри Android може запропонувати залишити її дані. Код прогресу копіюється лише тоді, коли ви натискаєте кнопку.
 
 **Реклама.** Гра показує рекламу через Google AdMob. Google може обробляти рекламний ідентифікатор, IP-адресу (приблизне місце), дані про пристрій і взаємодію з рекламою, щоб показувати й вимірювати рекламу та запобігати шахрайству. Докладніше: https://policies.google.com/technologies/partner-sites
 
