@@ -1,10 +1,10 @@
 {
- "version": "0.9.0",
- "code": 9,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.9.0.apk",
- "sha256": "6c842bc835e752fddc84f2cc599da38fa5915971e5c7fbd522bda05c16842b18",
+ "version": "0.10.0",
+ "code": 10,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.10.0.apk",
+ "sha256": "f75a731c0d2fa2f8866198379efb62ee36a5a642b2660369bee53f4ca1a1916f",
  "notes": {
-  "uk": "Карта кампанії з босами, завдання дня, підрив за командою, хвилі, льодохід, перехоплювачі, ремонтники, збереження місії",
-  "en": "Campaign map with bosses, daily bridge, fuse on command, waves, drifting ice, interceptors, repair teams, saved missions"
+  "uk": "Спільна таблиця рекордів. Це окрема нова гра: спершу скопіюй код прогресу (Налаштування > Прогрес) і встав його в новій, потім видали стару",
+  "en": "Shared leaderboards. It installs as a separate new game: first copy your progress code (Settings > Progress), paste it in the new one, then remove the old one"
  }
 }
