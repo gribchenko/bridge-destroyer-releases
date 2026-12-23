@@ -1,10 +1,10 @@
 {
- "version": "0.7.0",
- "code": 7,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.7.0.apk",
- "sha256": "4bee96f0b8c3be94db7b0d3407cc977c0c18c35ff3943351a40048387c502e6d",
+ "version": "0.9.0",
+ "code": 9,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.9.0.apk",
+ "sha256": "6c842bc835e752fddc84f2cc599da38fa5915971e5c7fbd522bda05c16842b18",
  "notes": {
-  "uk": "Нове керування «Повна фізика»: два стіки, зависання, інерція та газ, як у справжнього FPV",
-  "en": "New Full physics controls: two sticks, hover, inertia and throttle like a real FPV drone"
+  "uk": "Карта кампанії з босами, завдання дня, підрив за командою, хвилі, льодохід, перехоплювачі, ремонтники, збереження місії",
+  "en": "Campaign map with bosses, daily bridge, fuse on command, waves, drifting ice, interceptors, repair teams, saved missions"
  }
 }
