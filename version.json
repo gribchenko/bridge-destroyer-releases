@@ -1,10 +1,10 @@
 {
- "version": "0.6.0",
- "code": 6,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.6.0.apk",
- "sha256": "7bc5c8fd855cb735ce7c3322228c51fe8516fe47f362466bd2c392adb6ea4882",
+ "version": "0.7.0",
+ "code": 7,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.7.0.apk",
+ "sha256": "4bee96f0b8c3be94db7b0d3407cc977c0c18c35ff3943351a40048387c502e6d",
  "notes": {
-  "uk": "Фотореалістична природа, віддзеркалення в річці, місії з куполом ППО та хитрим підривом",
-  "en": "Photo landscapes, river reflections, missions with a defence dome and a cargo trap"
+  "uk": "Нове керування «Повна фізика»: два стіки, зависання, інерція та газ, як у справжнього FPV",
+  "en": "New Full physics controls: two sticks, hover, inertia and throttle like a real FPV drone"
  }
 }
