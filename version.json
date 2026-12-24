@@ -1,10 +1,10 @@
 {
- "version": "0.13.0",
- "code": 13,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.13.0.apk",
- "sha256": "476e21cacd78884d0bc02747abbbe327e6daa3e42ba318053ce15ed389d6036d",
+ "version": "0.14.0",
+ "code": 14,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.14.0.apk",
+ "sha256": "4c6a9eae38bffdd951fbc937d9a98ff296de8d194f0a14e0d191f6b42090a88b",
  "notes": {
-  "uk": "Гусениці й колеса рвуться, колона об'їжджає підбиту техніку, поїзди сходять з рейок, мости з дорогою і колією, кораблі, катери та рухомі вогневі групи, скрип металу і повтор обвалу.",
-  "en": "Torn tracks and wheels, convoys drive around wrecks, trains derail, road and rail bridges, ships, gunboats and moving fire groups, creaking metal and a slow motion replay."
+  "uk": "Нове стартове меню, навчання в першій місії, понтонна переправа поруч зі зруйнованим прольотом, зустрічні машини пропускають колону, гра питає перед виходом.",
+  "en": "New start screen, a tutorial in the first mission, a pontoon crossing next to the fallen span, oncoming traffic gives way, the game asks before closing."
  }
 }
