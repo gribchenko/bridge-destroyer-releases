@@ -1,10 +1,10 @@
 {
- "version": "0.11.0",
- "code": 11,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.11.0.apk",
- "sha256": "7d0eaae6891d20c1e5dcb9d8d7734e6e2ed6b941e442facea61d3d36e6b08db3",
+ "version": "0.12.0",
+ "code": 12,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.12.0.apk",
+ "sha256": "729b9a155ab504dc92fa69996b708e7db3db34c8182b9d36ab5043e4d4a269bd",
  "notes": {
-  "uk": "Розкладка для лівої і правої руки, спільна таблиця рекордів. Якщо в тебе 0.9 або старіша: гра встане окремо, тож спершу скопіюй код прогресу (Налаштування > Прогрес) і встав його в новій",
-  "en": "Layout for either hand, shared leaderboards. If you have 0.9 or older: it installs as a separate game, so first copy your progress code (Settings > Progress) and paste it in the new one"
+  "uk": "Цегляні й кам'яні опори, ковані перила, провисання тросів, новий вогонь і дим, чиста вода. Щоденні завдання, золотий конвой і хитрі бонусні місії",
+  "en": "Brick and stone piers, wrought iron railings, sagging cables, new fire and smoke, cleaner water. Daily jobs, golden convoy and tricky bonus missions"
  }
 }
