@@ -1,10 +1,10 @@
 {
- "version": "0.14.0",
- "code": 14,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.14.0.apk",
- "sha256": "4c6a9eae38bffdd951fbc937d9a98ff296de8d194f0a14e0d191f6b42090a88b",
+ "version": "0.15.0",
+ "code": 15,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.15.0.apk",
+ "sha256": "eed76bd79bb28a772f5508c03fb84e7864d86c46d2e369a642c3c6866919d1bd",
  "notes": {
-  "uk": "Нове стартове меню, навчання в першій місії, понтонна переправа поруч зі зруйнованим прольотом, зустрічні машини пропускають колону, гра питає перед виходом.",
-  "en": "New start screen, a tutorial in the first mission, a pontoon crossing next to the fallen span, oncoming traffic gives way, the game asks before closing."
+  "uk": "Багаторівневі розв'язки без води, гігантські мости з польотом уздовж, поле в кілька разів більше, техніка й цистерни мнуться, цілі навколо: паливні баки, склади, радар, підстанція, кораблі.",
+  "en": "Multi-level interchanges on dry land, giant bridges to fly along, a much wider field, vehicles and tanks crumple, targets around: fuel tanks, depots, a radar, a substation, ships."
  }
 }
