@@ -1,10 +1,10 @@
 {
- "version": "0.15.0",
- "code": 15,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.15.0.apk",
- "sha256": "eed76bd79bb28a772f5508c03fb84e7864d86c46d2e369a642c3c6866919d1bd",
+ "version": "0.16.0",
+ "code": 16,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.16.0.apk",
+ "sha256": "d7f3c587fe1ecdf990a8fd17a9ee98410d0ec624f210ea24a4d048d751bd8375",
  "notes": {
-  "uk": "Багаторівневі розв'язки без води, гігантські мости з польотом уздовж, поле в кілька разів більше, техніка й цистерни мнуться, цілі навколо: паливні баки, склади, радар, підстанція, кораблі.",
-  "en": "Multi-level interchanges on dry land, giant bridges to fly along, a much wider field, vehicles and tanks crumple, targets around: fuel tanks, depots, a radar, a substation, ships."
+  "uk": "Збереження прогресу в Google, власне ім'я, рейтинг кампанії та кожної місії. Знаки K, X, H, R на техніці, монумент, лучні трави й квіти, качки, спів птахів, гроза, калюжі.",
+  "en": "Progress saved in Google, your own name, tables for the campaign and every mission. Signs K, X, H, R on vehicles, a monument, meadows and flowers, ducks, birdsong, thunder, puddles."
  }
 }
