@@ -1,10 +1,10 @@
 {
- "version": "0.17.1",
- "code": 18,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.17.1.apk",
- "sha256": "ada4bf899ce02f207a6587f1fc8f91cdf910c93374733dbb0185695b45a31f3a",
+ "version": "0.18.0",
+ "code": 19,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.18.0.apk",
+ "sha256": "988ef42db3d9d2e7d5ac00988cd9eb7a3c1d81575689d0aa93f6e505070d4dc1",
  "notes": {
-  "uk": "Річка тепер нескінченна на всіх місіях: міст більше не можна обʼїхати. Слабке місце підписане, стрілка веде до потрібної машини, маяки мигають зеленим. Виправлено велетенські темні площини на мостах із залізницею.",
-  "en": "The river is now endless on every mission: no way round the bridge. The weak spot is labelled, an arrow leads to the marked truck, beacons blink green. Fixed giant dark planes on railway bridges."
+  "uk": "Міст на двох: ламайте один міст із другом по черзі, за кодом. Міст тижня: один велетень на всіх гравців зі спільними нагородами. Нові медалі.",
+  "en": "Bridge for two: break one bridge with a friend by turns, by code. Bridge of the week: one giant for all players with shared rewards. New medals."
  }
 }
