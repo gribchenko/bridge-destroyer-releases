@@ -1,10 +1,10 @@
 {
- "version": "0.16.0",
- "code": 16,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.16.0.apk",
- "sha256": "d7f3c587fe1ecdf990a8fd17a9ee98410d0ec624f210ea24a4d048d751bd8375",
+ "version": "0.17.0",
+ "code": 17,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.17.0.apk",
+ "sha256": "372c9f3e0fcdcd917b9a55cf0a7c8eb081697526efafcf3937c22f11f288715d",
  "notes": {
-  "uk": "Збереження прогресу в Google, власне ім'я, рейтинг кампанії та кожної місії. Знаки K, X, H, R на техніці, монумент, лучні трави й квіти, качки, спів птахів, гроза, калюжі.",
-  "en": "Progress saved in Google, your own name, tables for the campaign and every mission. Signs K, X, H, R on vehicles, a monument, meadows and flowers, ducks, birdsong, thunder, puddles."
+  "uk": "Пауза, радар, пастки, фокус, майстерня з модулями й фарбою, рейд, дуелі за кодом, виклики в кожній місії, медалі, фоторежим, нові налаштування.",
+  "en": "Pause, radar, decoys, focus, a workshop with modules and paint, raids, duels by code, a challenge in every mission, medals, photo mode, new settings."
  }
 }

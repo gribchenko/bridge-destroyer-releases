@@ -10,6 +10,8 @@ Effective date: 25 December 2026. Developer: GSA Production.
 
 **Google sign-in (optional).** If you press "Sign in with Google", Google gives the game an ID token. Firebase Authentication stores your Google account ID, email address, name and profile picture link. We use them only to recognise you. Your game progress (stars, coins, purchases, records, settings of difficulty, chosen name) is stored in our Firebase database, readable by your account and by the developer. Other players never see your email. "Delete my data from the server" in Profile deletes the progress, the rows and the account.
 
+**Photos and duel codes.** Photo mode saves pictures of the game only on your phone. A duel code holds a bridge number and a result, nothing about you. Nothing is sent anywhere unless you share it yourself.
+
 **Advertising.** The game shows ads through Google AdMob. Google may process the advertising ID, IP address (approximate location), device information, and ad interactions in order to show and measure ads, prevent fraud and limit repeats. Details: https://policies.google.com/technologies/partner-sites
 
 **Your choice.** Where the law requires it, the game asks for consent before ads are requested. You can change it later in Settings > Ad consent when that button is shown. You can also delete or reset the advertising ID in Android settings.
@@ -27,6 +29,8 @@ Effective date: 25 December 2026. Developer: GSA Production.
 **Таблиці рекордів (за бажанням).** Коли ви відкриваєте таблиці, гра створює анонімний обліковий запис у Google Firebase: лише випадковий ідентифікатор гравця. І тільки якщо ви натиснете кнопку участі, там зберігатимуться також позивний, який вигадала гра, або ім'я, яке ви вписали самі, ваші результати (зірки, пуски, час), а для моста дня ще й дату. Інші гравці бачать це ім'я й результати, тож не вписуйте справжнє ім'я, якщо не хочете його показувати. Якщо хтось поскаржиться на ім'я, скарга з цим ім'ям зберігається. Для таблиць не потрібні ні пошта, ні телефон. Під час з'єднання Google отримує вашу IP-адресу. Кнопка «Видалити мої дані з сервера» у профілі видаляє ваші рядки й цей обліковий запис; якщо знову відкрити таблиці, створиться новий порожній. Видалення гри їх не стирає, тому спершу натисніть кнопку. Докладніше: https://firebase.google.com/support/privacy
 
 **Вхід через Google (за бажанням).** Якщо ви натиснете «Увійти через Google», Google передасть грі токен входу. Firebase Authentication зберігає ідентифікатор вашого облікового запису Google, адресу пошти, ім'я та посилання на фото профілю. Вони потрібні лише, щоб упізнати вас. Прогрес гри (зірки, монети, покупки, рекорди, складність, вибране ім'я) зберігається в нашій базі Firebase; прочитати його можете ви та розробник. Інші гравці вашої пошти не бачать. «Видалити мої дані з сервера» у профілі видаляє прогрес, рядки й обліковий запис.
+
+**Фото й коди дуелей.** Фоторежим зберігає знімки гри лише на вашому телефоні. Код дуелі містить номер моста й результат, про вас там нічого немає. Без вашої дії нічого нікуди не надсилається.
 
 **Реклама.** Гра показує рекламу через Google AdMob. Google може обробляти рекламний ідентифікатор, IP-адресу (приблизне місце), дані про пристрій і взаємодію з рекламою, щоб показувати й вимірювати рекламу та запобігати шахрайству. Докладніше: https://policies.google.com/technologies/partner-sites
 
