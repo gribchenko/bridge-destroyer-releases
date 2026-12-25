@@ -1,10 +1,10 @@
 {
- "version": "0.18.0",
- "code": 19,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.18.0.apk",
- "sha256": "988ef42db3d9d2e7d5ac00988cd9eb7a3c1d81575689d0aa93f6e505070d4dc1",
+ "version": "0.18.1",
+ "code": 20,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.18.1.apk",
+ "sha256": "45448682005cae625f791c0ee2c97bc39c9ef4a2d29b656940a934f5c363aa7a",
  "notes": {
-  "uk": "Міст на двох: ламайте один міст із другом по черзі, за кодом. Міст тижня: один велетень на всіх гравців зі спільними нагородами. Нові медалі.",
-  "en": "Bridge for two: break one bridge with a friend by turns, by code. Bridge of the week: one giant for all players with shared rewards. New medals."
+  "uk": "Мости тепер стоять на опорах і берегах: камінь та сталеві опорні частини під кожним прольотом, вузькі стики. У «Мості на двох» дуже зруйнований міст завжди передається напарнику.",
+  "en": "Bridges now rest on their piers and banks: stone and steel bearings under every span, narrow joints. In Bridge for two a badly crushed bridge always reaches your partner."
  }
 }
