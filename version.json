@@ -1,10 +1,10 @@
 {
- "version": "0.17.0",
- "code": 17,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.17.0.apk",
- "sha256": "372c9f3e0fcdcd917b9a55cf0a7c8eb081697526efafcf3937c22f11f288715d",
+ "version": "0.17.1",
+ "code": 18,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.17.1.apk",
+ "sha256": "ada4bf899ce02f207a6587f1fc8f91cdf910c93374733dbb0185695b45a31f3a",
  "notes": {
-  "uk": "Пауза, радар, пастки, фокус, майстерня з модулями й фарбою, рейд, дуелі за кодом, виклики в кожній місії, медалі, фоторежим, нові налаштування.",
-  "en": "Pause, radar, decoys, focus, a workshop with modules and paint, raids, duels by code, a challenge in every mission, medals, photo mode, new settings."
+  "uk": "Річка тепер нескінченна на всіх місіях: міст більше не можна обʼїхати. Слабке місце підписане, стрілка веде до потрібної машини, маяки мигають зеленим. Виправлено велетенські темні площини на мостах із залізницею.",
+  "en": "The river is now endless on every mission: no way round the bridge. The weak spot is labelled, an arrow leads to the marked truck, beacons blink green. Fixed giant dark planes on railway bridges."
  }
 }
