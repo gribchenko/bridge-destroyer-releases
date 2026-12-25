@@ -1,10 +1,10 @@
 {
- "version": "0.18.1",
- "code": 20,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.18.1.apk",
- "sha256": "45448682005cae625f791c0ee2c97bc39c9ef4a2d29b656940a934f5c363aa7a",
+ "version": "0.18.2",
+ "code": 21,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.18.2.apk",
+ "sha256": "bc72ec18c0d7a3670a50a8650fd3704864d2cc568ed3004559cc93ca19607b29",
  "notes": {
-  "uk": "Мости тепер стоять на опорах і берегах: камінь та сталеві опорні частини під кожним прольотом, вузькі стики. У «Мості на двох» дуже зруйнований міст завжди передається напарнику.",
-  "en": "Bridges now rest on their piers and banks: stone and steel bearings under every span, narrow joints. In Bridge for two a badly crushed bridge always reaches your partner."
+  "uk": "Режим 120 кадрів для швидких екранів: Налаштування, Картинка. Гра сама перемикає екран телефону.",
+  "en": "120 frames on fast screens: Settings, Picture. The game switches the screen of the phone by itself."
  }
 }
