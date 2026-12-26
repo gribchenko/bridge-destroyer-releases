@@ -1,10 +1,10 @@
 {
- "version": "0.18.3",
- "code": 22,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.18.3.apk",
- "sha256": "a885c8234c5af4d81d9fa8a2204ef6341fc5d16de439864bf92a43aec537968f",
+ "version": "0.18.4",
+ "code": 23,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.18.4.apk",
+ "sha256": "29b2da4144d121f31abf2ca497fba35743868edc2feec9bc8d64661c5e892ed5",
  "notes": {
-  "uk": "Техніка на мості, що падає, більше не провалюється крізь плити: вона котиться схилом і зривається з краю. Проліт, що впав на корабель, топить його або ламає навпіл. Кораблі зупиняються перед перекритим руслом.",
-  "en": "Vehicles on a falling bridge no longer sink through the slabs: they slide down the slope and drop off the edge. A span that lands on a ship sinks it or breaks it in two. Ships stop before a blocked channel."
+  "uk": "Машини на нижній дорозі більше не їдуть крізь руїни: об'їжджають, зупиняються або розвертаються, а уламки б'ють їх згори. Проліт, що впав у воду, здіймає високу хвилю: вона перекидає катери, баржі й кораблі.",
+  "en": "Traffic on the lower road no longer drives through the ruins: it goes round, stops or turns back, and falling pieces hit it. A span that falls into the river raises a high wave that turns boats, barges and ships over."
  }
 }
