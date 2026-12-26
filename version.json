@@ -1,10 +1,10 @@
 {
- "version": "0.18.2",
- "code": 21,
- "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.18.2.apk",
- "sha256": "bc72ec18c0d7a3670a50a8650fd3704864d2cc568ed3004559cc93ca19607b29",
+ "version": "0.18.3",
+ "code": 22,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.18.3.apk",
+ "sha256": "a885c8234c5af4d81d9fa8a2204ef6341fc5d16de439864bf92a43aec537968f",
  "notes": {
-  "uk": "Режим 120 кадрів для швидких екранів: Налаштування, Картинка. Гра сама перемикає екран телефону.",
-  "en": "120 frames on fast screens: Settings, Picture. The game switches the screen of the phone by itself."
+  "uk": "Техніка на мості, що падає, більше не провалюється крізь плити: вона котиться схилом і зривається з краю. Проліт, що впав на корабель, топить його або ламає навпіл. Кораблі зупиняються перед перекритим руслом.",
+  "en": "Vehicles on a falling bridge no longer sink through the slabs: they slide down the slope and drop off the edge. A span that lands on a ship sinks it or breaks it in two. Ships stop before a blocked channel."
  }
 }
