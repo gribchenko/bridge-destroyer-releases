@@ -1,0 +1,10 @@
+{
+ "version": "0.23.0",
+ "code": 35,
+ "apk": "https://raw.githubusercontent.com/gribchenko/bridge-destroyer-releases/main/BridgeDestroyer-0.23.0.apk",
+ "sha256": "8e06ad04ba2e9fb06e19688c7d4b40195bf16a71d7644ab5f1df6ea3c3f86de2",
+ "notes": {
+  "uk": "Кампанія стала історією: рація, загін «Кажан» та інженер Кальт, який запам'ятовує, куди ти б'єш, і захищає це місце. Вечірні новини про кожен обвал і музей уламків з мостів-босів.",
+  "en": "The campaign is now a story: radio, Bat Squad, and engineer Kalt, who remembers where you strike and covers that place. Evening news about every collapse and a museum of wreckage from boss bridges."
+ }
+}
